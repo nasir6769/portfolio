@@ -5,44 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Nasir Ahmad Sadi - Full Stack Developer and Computer Science Engineering student.">
+    <meta name="description" content="Nasir Ahmad Sadi - Full Stack Developer and Computer Science Engineering Student">
 
-    <title>Nasir Ahmad Sadi | Full Stack Developer</title>
+    <title>Nasir Ahmad Sadi | Home</title>
 
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <!-- Navbar -->
-    <header class="header">
-        <nav class="navbar container">
-            <a href="#home" class="logo">NASIR<span>.</span></a>
-
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home" class="active">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-
-            <a href="assets/resume.pdf" download class="nav-resume">
-                Resume ↗
-            </a>
-
-            <button class="menu-toggle" id="menuToggle"
-                    aria-label="Toggle navigation"
-                    aria-expanded="false">
-                ☰
-            </button>
-        </nav>
-    </header>
+    <header id="header" class="header"></header>
 
     <main>
 
-        <!-- Hero Section -->
-        <section id="home" class="hero container">
+        <section class="hero container" id="home">
 
             <div class="hero-content">
 
@@ -68,7 +45,8 @@
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">
+
+                    <a href="projects.html" class="btn btn-primary">
                         Explore My Work ↗
                     </a>
 
@@ -76,402 +54,42 @@
                        class="btn btn-outline" download>
                         Download CV ↓
                     </a>
+
                 </div>
 
                 <div class="hero-socials">
-                    <a href="#contact">Get in touch ↗</a>
+                    <a href="contact.html">Get in touch ↗</a>
                     <span>•</span>
                     <span>Bengaluru, India</span>
                 </div>
 
             </div>
 
-            <!-- Developer Code Card -->
+            <!-- Profile Photograph -->
+
             <div class="hero-visual">
-                <div class="code-card">
 
-                    <div class="code-header">
-                        <div class="window-dots">
-                            <span></span>
-                            <span></span>
-                            <span></span>
+                <div class="profile-card">
+
+                    <div class="profile-image-wrapper">
+
+                        <img src="assets/profile.png"
+                             alt="Nasir Ahmad Sadi"
+                             class="profile-image">
+
+                    </div>
+
+                    <div class="profile-info">
+
+                        <div>
+                            <h3>Nasir Ahmad Sadi</h3>
+                            <p>Full Stack Developer</p>
                         </div>
 
-                        <span>developer.js</span>
-                    </div>
-
-                    <div class="code-body">
-<pre><span class="code-purple">const</span> developer = {
-    name: <span class="code-green">"Nasir Ahmad Sadi"</span>,
-    role: <span class="code-green">"Full Stack Developer"</span>,
-    location: <span class="code-green">"India"</span>,
-
-    stack: [
-        <span class="code-green">"React"</span>,
-        <span class="code-green">"FastAPI"</span>,
-        <span class="code-green">"PostgreSQL"</span>,
-        <span class="code-green">"JavaScript"</span>
-    ],
-
-    building: <span class="code-green">"Zuv"</span>,
-    learning: <span class="code-green">"Always"</span>,
-    available: <span class="code-purple">true</span>
-};</pre>
-                    </div>
-
-                    <div class="code-footer">
                         <span class="status-dot"></span>
-                        Ready to build something meaningful.
-                    </div>
-
-                </div>
-            </div>
-
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="section container reveal">
-
-            <div class="section-heading">
-                <p class="section-label">01 / ABOUT ME</p>
-                <h2>Beyond the <span>code.</span></h2>
-            </div>
-
-            <div class="about-grid">
-
-                <div class="about-content">
-                    <p>
-                        I'm Nasir Ahmad Sadi, a Computer Science
-                        Engineering student and aspiring full-stack
-                        software developer with a strong interest in
-                        building meaningful digital products.
-                    </p>
-
-                    <p>
-                        I enjoy working across the development stack,
-                        from designing responsive frontend interfaces
-                        to implementing REST APIs, authentication
-                        systems and relational databases.
-                    </p>
-
-                    <p>
-                        My current flagship project is Zuv, a digital
-                        marketplace designed to connect Kashmiri artisans,
-                        farmers and local producers with retail and
-                        wholesale buyers.
-                    </p>
-
-                    <p>
-                        I'm also exploring AI-powered applications
-                        and how intelligent features can enhance
-                        modern software products.
-                    </p>
-                </div>
-
-                <div class="about-cards">
-
-                    <article class="info-card">
-                        <span class="card-label">EDUCATION</span>
-                        <h3>Computer Science Engineering</h3>
-                        <p>Undergraduate · 2024 – Present</p>
-                    </article>
-
-                    <article class="info-card">
-                        <span class="card-label">CURRENTLY BUILDING</span>
-                        <h3>Zuv — The Soul of Kashmir</h3>
-                        <p>B2C and B2B Digital Marketplace</p>
-                    </article>
-
-                    <article class="info-card">
-                        <span class="card-label">CURRENT FOCUS</span>
-                        <h3>Full Stack Development</h3>
-                        <p>Modern web applications and AI integration</p>
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="section container reveal">
-
-            <div class="section-heading">
-                <p class="section-label">02 / TECHNICAL SKILLS</p>
-                <h2>My developer <span>toolkit.</span></h2>
-                <p>Technologies I use to turn ideas into applications.</p>
-            </div>
-
-            <div class="skills-grid">
-
-                <article class="skill-card">
-                    <span class="skill-icon">&lt;/&gt;</span>
-                    <h3>Programming Languages</h3>
-
-                    <div class="tags">
-                        <span>C++</span>
-                        <span>Python</span>
-                        <span>JavaScript</span>
-                        <span>SQL</span>
-                    </div>
-                </article>
-
-                <article class="skill-card">
-                    <span class="skill-icon">◇</span>
-                    <h3>Frontend Development</h3>
-
-                    <div class="tags">
-                        <span>React.js</span>
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>React Router</span>
-                        <span>Context API</span>
-                        <span>Responsive Design</span>
-                        <span>Vite</span>
-                    </div>
-                </article>
-
-                <article class="skill-card">
-                    <span class="skill-icon">{ }</span>
-                    <h3>Backend Development</h3>
-
-                    <div class="tags">
-                        <span>FastAPI</span>
-                        <span>REST APIs</span>
-                        <span>JWT</span>
-                        <span>Authentication</span>
-                        <span>Axios</span>
-                    </div>
-                </article>
-
-                <article class="skill-card">
-                    <span class="skill-icon">▤</span>
-                    <h3>Databases</h3>
-
-                    <div class="tags">
-                        <span>PostgreSQL</span>
-                        <span>MySQL</span>
-                        <span>Relational Databases</span>
-                        <span>Database Design</span>
-                    </div>
-                </article>
-
-                <article class="skill-card">
-                    <span class="skill-icon">⌘</span>
-                    <h3>Developer Tools</h3>
-
-                    <div class="tags">
-                        <span>Git</span>
-                        <span>GitHub</span>
-                        <span>VS Code</span>
-                        <span>Postman</span>
-                    </div>
-                </article>
-
-                <article class="skill-card">
-                    <span class="skill-icon">◎</span>
-                    <h3>Core Computer Science</h3>
-
-                    <div class="tags">
-                        <span>Data Structures</span>
-                        <span>Algorithms</span>
-                        <span>OOP</span>
-                        <span>DBMS</span>
-                        <span>Computer Networks</span>
-                    </div>
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="section container reveal">
-
-            <div class="section-heading">
-                <p class="section-label">03 / SELECTED WORK</p>
-                <h2>Ideas turned into <span>reality.</span></h2>
-                <p>A selection of projects I have designed and developed.</p>
-            </div>
-
-            <!-- Zuv Featured Project -->
-            <article class="featured-project">
-
-                <div class="zuv-visual">
-                    <div class="zuv-brand">
-                        <span class="zuv-symbol">✦</span>
-                        <h3>Zuv.</h3>
-                        <p>The Soul of Kashmir</p>
-
-                        <div class="zuv-line"></div>
-
-                        <span class="zuv-subtitle">
-                            FROM THE HANDS OF KASHMIR,
-                            TO THE WORLD.
-                        </span>
-                    </div>
-                </div>
-
-                <div class="project-content">
-
-                    <div class="project-meta">
-                        <span class="featured-label">FEATURED PROJECT</span>
-                        <span class="project-status">In Development</span>
-                    </div>
-
-                    <h3>Zuv</h3>
-                    <h4>B2C & B2B Digital Marketplace</h4>
-
-                    <p>
-                        A heritage-inspired digital marketplace
-                        connecting Kashmiri artisans, farmers and
-                        local producers directly with customers,
-                        retailers and wholesale buyers.
-                    </p>
-
-                    <ul class="project-features">
-                        <li>Product discovery, filtering and sorting</li>
-                        <li>Reusable component-based frontend architecture</li>
-                        <li>Cart management with Context API and reducers</li>
-                        <li>Wholesale catalogue and RFQ workflows</li>
-                        <li>Producer storytelling and cultural authenticity</li>
-                    </ul>
-
-                    <div class="tags">
-                        <span>React.js</span>
-                        <span>JavaScript</span>
-                        <span>Vite</span>
-                        <span>Context API</span>
-                        <span>React Router</span>
-                    </div>
-
-                </div>
-
-            </article>
-
-            <div class="projects-grid">
-
-                <!-- Event Management -->
-                <article class="project-card">
-
-                    <div class="project-preview event-preview">
-                        <span class="preview-number">02</span>
-
-                        <div class="preview-content">
-                            <span class="preview-icon">▦</span>
-                            <h3>Event Management</h3>
-                            <p>Backend Architecture & REST APIs</p>
-                        </div>
-                    </div>
-
-                    <div class="project-content">
-                        <span class="card-label">BACKEND DEVELOPMENT</span>
-
-                        <h3>Event Management System</h3>
-
-                        <p>
-                            A backend-driven application supporting
-                            event organizers and users through secure
-                            authentication and database-driven workflows.
-                        </p>
-
-                        <ul class="project-features">
-                            <li>JWT-based authentication</li>
-                            <li>Role-based authorization</li>
-                            <li>Event management CRUD APIs</li>
-                            <li>Relational database design</li>
-                        </ul>
-
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>FastAPI</span>
-                            <span>PostgreSQL</span>
-                            <span>JWT</span>
-                        </div>
-                    </div>
-
-                </article>
-
-                <!-- Nexora -->
-                <article class="project-card">
-
-                    <div class="project-preview nexora-preview">
-                        <span class="preview-number">03</span>
-
-                        <div class="preview-content">
-                            <span class="preview-icon">◈</span>
-                            <h3>Nexora.</h3>
-                            <p>Intelligent Merchant Network</p>
-                        </div>
-                    </div>
-
-                    <div class="project-content">
-
-                        <span class="card-label">FRONTEND DEVELOPMENT</span>
-
-                        <h3>Nexora — Local Merchant Network</h3>
-
-                        <p>
-                            A B2B platform frontend connecting local
-                            merchants, suppliers and administrators
-                            through streamlined business workflows.
-                        </p>
-
-                        <ul class="project-features">
-                            <li>Role-based dashboards</li>
-                            <li>Protected routes</li>
-                            <li>Inventory and procurement interfaces</li>
-                            <li>REST API-ready frontend architecture</li>
-                        </ul>
-
-                        <div class="tags">
-                            <span>React.js</span>
-                            <span>JavaScript</span>
-                            <span>Axios</span>
-                            <span>React Router</span>
-                        </div>
 
                     </div>
 
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="section container reveal">
-
-            <div class="contact-box">
-
-                <p class="section-label">04 / GET IN TOUCH</p>
-
-                <h2>Let's build something<br><span>meaningful.</span></h2>
-
-                <p>
-                    I'm open to software engineering internships,
-                    full-stack development opportunities and
-                    collaborative projects.
-                </p>
-
-                <a href="mailto:nsyousuf629@gmail.com"
-                   class="btn btn-primary">
-                    Say Hello ↗
-                </a>
-
-                <div class="email-row">
-                    <span id="emailAddress">nsyousuf629@gmail.com</span>
-
-                    <button id="copyEmail" class="copy-btn">
-                        Copy
-                    </button>
-                </div>
-
-                <p id="copyStatus" aria-live="polite"></p>
-
-                <div class="contact-socials">
-                    <!-- Add your actual GitHub and LinkedIn profile links here -->
                 </div>
 
             </div>
@@ -480,30 +98,7 @@
 
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-
-        <div class="container footer-content">
-
-            <a href="#home" class="logo">NASIR<span>.</span></a>
-
-            <p>
-                © <span id="year"></span> Nasir Ahmad Sadi.
-                Designed & Built with HTML, CSS and JavaScript.
-            </p>
-
-            <a href="#home" class="back-link">Back to top ↑</a>
-
-        </div>
-
-    </footer>
-
-    <button id="backToTop" class="back-to-top"
-            aria-label="Back to top" hidden>
-        ↑
-    </button>
-
-    <script src="script.js"></script>
+    <footer id="footer" class="footer"></footer>
 
 </body>
 </html>
